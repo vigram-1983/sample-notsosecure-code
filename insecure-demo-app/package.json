@@ -1,0 +1,15 @@
+{
+  "name": "insecure-demo-app",
+  "version": "1.0.0",
+  "description": "Demo Node.js app with intentional security vulnerabilities for AWS CodeGuru Security scan",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "aws-sdk": "^2.1467.0",
+    "js-yaml": "^4.1.0"
+  }
+}
